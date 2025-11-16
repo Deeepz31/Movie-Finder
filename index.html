@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Movie Finder — Netflix Style</title>
+  <link rel="stylesheet" href="design.css">
+</head>
+<body>
+
+  <header class="site-header">
+<div class="logo" id="logo3d">🎬 Movie Finder</div>
+
+    <!-- small header search (hidden on load) -->
+    <div class="header-search hidden" id="headerSearchWrap">
+      <input id="headerQuery" type="text" placeholder="Search movie (e.g. Inception)" />
+      <button id="headerSearchBtn">Search</button>
+    </div>
+  </header>
+
+  <!-- HERO (center search) -->
+ <section id="hero" class="hero">
+
+    <div class="hero-center">
+
+        <!-- BIG CENTERED LOGO -->
+        <div id="heroLogo" class="hero-logo">🎬 Movie Finder</div>
+
+        <h1 class="hero-title">Search everything about your favourite movie</h1>
+
+        <div class="hero-search">
+            <input id="heroQuery" type="text" placeholder="Type a movie name..." />
+            <button id="heroSearchBtn">Search</button>
+        </div>
+
+        <p class="hint">Find cast, trailers, plot, ratings and more — instantly.</p>
+    </div>
+
+</section>
+
+
+
+  <!-- MAIN PAGE (hidden until search) -->
+  <main class="main-area">
+    <section id="movieCard" class="movie-card hidden">
+      <div class="left">
+        <img id="poster" src="" alt="Poster" />
+        <div class="link-box">
+          <button id="trailerBtn" class="btn hidden">▶ Watch Trailer</button>
+          <a id="tmdbBtn" href="#" class="btn ghost" target="_blank">Open on TMDB</a>
+        </div>
+      </div>
+
+      <div class="right">
+        <h2 id="title" class="title"></h2>
+        <p id="meta" class="subtitle"></p>
+        <p id="overview" class="overview"></p>
+
+        <div class="stats">
+          <div><strong>Rating</strong><div id="rating">—</div></div>
+          <div><strong>Runtime</strong><div id="runtime">—</div></div>
+          <div><strong>Genres</strong><div id="genres">—</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="castSection" class="cast-section hidden">
+      <h3>Top Cast</h3>
+      <div id="castList" class="cast-list"></div>
+    </section>
+  </main>
+
+  <div id="message" class="message hidden"></div>
+
+  <!-- OVERLAY BACKDROP & POPUP -->
+  <div id="overlayBg" class="overlay-bg hidden"></div>
+  <div id="overlay" class="overlay hidden" aria-hidden="true">
+    <button id="overlayClose" class="overlay-close" aria-label="Close">✕</button>
+    <div class="overlay-left">
+      <img id="overlayPhoto" src="" alt="actor">
+    </div>
+    <div class="overlay-right">
+      <h2 id="overlayName"></h2>
+      <p id="overlayCharacter" class="overlay-char"></p>
+      <div class="overlay-stats">
+        <div><strong>Age</strong><div id="overlayAge">—</div></div>
+        <div><strong>Experience</strong><div id="overlayExp">—</div></div>
+        <div><strong>Known For</strong><div id="overlayKnown">—</div></div>
+      </div>
+      <div class="section">
+        <h4>About Character</h4>
+        <p id="overlayCharText" class="overlay-text small-muted"></p>
+      </div>
+      <div class="section">
+        <h4>Biography</h4>
+        <p id="overlayBio" class="overlay-text"></p>
+      </div>
+      <a id="overlayInsta" class="insta hidden" href="#" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </div>
+<footer class="site-footer">
+  <p id="footerType"></p>
+
+  <p class="footer-line">© 2025 All Rights Reserved</p>
+
+  <p class="footer-line">
+    To know more about the founder,
+    <a href="#" id="founderLink">click here</a>
+  </p>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
